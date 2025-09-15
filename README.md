@@ -1,16 +1,16 @@
 ## Hi there 👋
+# Salom, men [Murodbek] 👋
+Java va Spring Boot dasturchisiman. REST API va PostgreSQL bilan ishlashga ixtisoslashganman.
 
-<!--
-**murodaz999/murodaz999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Ko'nikmalar 🛠️
+- **Backend:** Java, Spring Boot, Spring Security, PostgreSQL
+- **Tools:** Git, Docker, Postman
+- **API:** REST
+## Loyihalarim 📚
+- **[Super oil_app](https://github.com/MrXDomen/super_oil3.0)**: Api bilan ishlangan asosiy ilova back-end qismi.
 
-Here are some ideas to get you started:
+## Aloqa 📫
+- Email: murodaz999@email.com
+- whatsApp:[Chat with me](https://wa.me/998970708421) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername)
