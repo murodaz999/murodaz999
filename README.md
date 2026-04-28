@@ -1,16 +1,53 @@
-## Hi there 👋
-# Salom, men [Murodbek] 👋
-Java va Spring Boot dasturchisiman. REST API va PostgreSQL bilan ishlashga ixtisoslashganman.
 
-## Ko'nikmalar 🛠️
-- **Backend:** Java, Spring Boot, Spring Security, PostgreSQL
-- **Tools:** Git, Docker, Postman
-- **API:** REST
-## Loyihalarim 📚
-- **[Super oil_app](https://github.com/MrXDomen/super_oil3.0)**: Api bilan ishlangan asosiy ilova back-end qismi.
+# ⚡ Murod | Java Backend Developer
 
-## Aloqa 📫
-- Email: murodaz999@email.com
-- whatsApp:[Chat with me](https://wa.me/998970708421) 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername)
+public class Developer {
+    String name = "Murod";
+    String role = "Java & Spring Boot Developer";
+    String focus = "REST API & PostgreSQL";
+}
+````
+
+
+Backend:
+  - Java ☕
+  - Spring Boot 🌱
+  - Spring Security 🔐
+  - PostgreSQL 🐘
+
+Tools:
+  - Git 🔧
+  - Docker 🐳
+  - Postman 📬
+
+API:
+  - REST ⚡
+```
+
+## 📚 Projects
+
+```bash
+🔥 super_oil_app
+→ Backend qismi REST API asosida ishlab chiqilgan
+→ PostgreSQL bilan integratsiya qilingan
+```
+
+## 📫 Contact
+
+```ini
+Email      = murodaz999@email.com
+WhatsApp   = Chat with me
+Telegram   = @masadan999
+Instagram  = murodaz999
+```
+
+## ⚡ Motto
+
+```text
+"Clean code. Fast API. Strong backend."
+```
+
+```
+```
+
